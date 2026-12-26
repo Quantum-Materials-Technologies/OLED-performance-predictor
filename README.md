@@ -1,6 +1,6 @@
 # OLED Performance Predictor
 
-[![CI](https://github.com/luckycharmer/OLED-Performance-Predictor/actions/workflows/ci-and-release.yml/badge.svg?branch=main)](https://github.com/luckycharmer/OLED-Performance-Predictor/actions/workflows/ci-and-release.yml)
+[![CI](https://github.com/Quantum-Materials-Technologies/OLED-performance-predictor/actions/workflows/ci-and-release.yml/badge.svg?branch=main)](https://github.com/Quantum-Materials-Technologies/OLED-performance-predictor/actions/workflows/ci-and-release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 OLED Performance Predictor is a Streamlit application that uses machine learning
@@ -17,8 +17,8 @@ substitute for experimental validation.
 From the repository root, with Python 3.11 installed:
 
 ```bash
-git clone https://github.com/luckycharmer/OLED-Performance-Predictor.git
-cd OLED-Performance-Predictor
+git clone https://github.com/Quantum-Materials-Technologies/OLED-performance-predictor.git
+cd OLED-performance-predictor
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -38,6 +38,10 @@ for development and testing guidance.
 The CI and Release workflow runs tests on pushes to `main` when `tests/` exists.
 Its manual dispatch creates release `v0.1.0` from the selected ref; it fails if
 that release already exists.
+
+## Credits
+
+Original author: Jawad Amjad ([@Entangled-Jawad](https://github.com/Entangled-Jawad))
 
 ## Maintainer
 
