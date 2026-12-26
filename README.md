@@ -3,6 +3,12 @@
 [![CI](https://github.com/Quantum-Materials-Technologies/OLED-performance-predictor/actions/workflows/ci-and-release.yml/badge.svg?branch=main)](https://github.com/Quantum-Materials-Technologies/OLED-performance-predictor/actions/workflows/ci-and-release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> [!IMPORTANT]
+> This is a student-built teaching prototype, not a validated OLED predictor.
+> The dataset mixes organic solar cell and OLED devices: 64 of its 89 rows are
+> solar cell blends, some values are inconsistent, and some blend ratios are
+> corrupted. Do not use its predictions for research or device design.
+
 OLED Performance Predictor is a Streamlit application that uses machine learning
 to estimate organic light-emitting diode (OLED) performance from material blend
 properties and device parameters. It includes a dataset overview, model training,
